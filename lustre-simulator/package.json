@@ -1,0 +1,35 @@
+{
+  "name": "lustre-library",
+  "version": "1.0.0",
+  "description": "An interactive library analogy for the Lustre parallel filesystem.",
+  "license": "MIT",
+  "keywords": [
+    "phaser",
+    "next",
+    "nextjs",
+    "typescript",
+    "lustre"
+  ],
+  "scripts": {
+    "dev": "next dev -p 8080",
+    "build": "next build",
+    "typecheck": "tsc --noEmit"
+  },
+  "dependencies": {
+    "next": "15.3.1",
+    "phaser": "4.0.0",
+    "react": "19.0.0",
+    "react-dom": "19.0.0"
+  },
+  "devDependencies": {
+    "@types/node": "^20",
+    "@types/react": "^19",
+    "@types/react-dom": "^19",
+    "autoprefixer": "^10.7.0",
+    "eslint": "^8.57.1",
+    "eslint-config-next": "^15.3.1",
+    "postcss": "^8.5.34",
+    "tailwindcss": "^3.4.19",
+    "typescript": "^5"
+  }
+}

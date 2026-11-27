@@ -1,0 +1,22 @@
+{
+  "name": "simply-luster",
+  "version": "1.0.0",
+  "description": "A human-friendly CLI for Lustre filesystem status",
+  "type": "module",
+  "bin": {
+    "simply-luster": "./bin/run.js"
+  },
+  "scripts": {
+    "build": "tsc"
+  },
+  "oclif": {
+    "commands": "./dist/commands"
+  },
+  "dependencies": {
+    "@oclif/core": "^5.1.12"
+  },
+  "devDependencies": {
+    "@types/node": "^26.6.11",
+    "typescript": "^7.0.2"
+  }
+}

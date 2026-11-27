@@ -1,0 +1,28 @@
+#cloud-config
+# THIN scaffold — deliberately boring. Just the plumbing:
+# user/password, sudo, and the Lustre server repo. Nothing else.
+# No kernel installs, no systemd units, no magic: building the filesystem
+# is the hackathon. The step-by-step lives in README.md Part 2.
+# (The old zero-touch auto-provision version lives in git history.)
+manage_etc_hosts: false
+ssh_pwauth: true
+chpasswd:
+  list: |
+    almalinux:lustrelab
+  expire: false
+write_files:
+  - path: /etc/sudoers.d/99-lab
+    permissions: '0440'
+    content: |
+      almalinux ALL=(ALL) NOPASSWD:ALL
+  - path: /etc/yum.repos.d/lustre-server.repo
+    content: |
+      [lustre-server]
+      name=Lustre 2.17 Server, Whamcloud feature release for el9.7
+      baseurl=https://downloads.whamcloud.com/public/lustre/latest-feature-release/el9.7/server/
+      enabled=1
+      gpgcheck=0
+      [e2fsprogs-wc]
+      name=e2fsprogs-wc
+      baseurl=https://downloads.whamcloud.com/public/e2fsprogs/latest/el9
+      gpgcheck=0

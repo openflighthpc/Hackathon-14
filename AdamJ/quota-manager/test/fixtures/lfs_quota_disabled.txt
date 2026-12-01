@@ -1,0 +1,5 @@
+# captured 2026-11-27 from lustrelab-aj serverA: lfs quota -u almalinux /mnt/lustre
+# (quotas disabled — the blank-slate state)
+Disk quotas for usr almalinux (uid 1000):
+     Filesystem  kbytes  bquota  blimit  bgrace   files  iquota  ilimit  igrace
+    /mnt/lustre       0       0       0       -       0       0       0       -

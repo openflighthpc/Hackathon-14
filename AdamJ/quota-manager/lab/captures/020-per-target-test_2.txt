@@ -1,0 +1,4 @@
+Per-target for user test_2
+  MDT:0  blocks used 104      soft none     hard none     files used 2003   hard none  
+  OST:0  blocks used 92160    soft none     hard none     files used 1000   hard none  
+  OST:1  blocks used 3072     soft none     hard none     files used 1002   hard none  

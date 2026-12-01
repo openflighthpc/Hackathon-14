@@ -1,0 +1,8 @@
+# PREDICTED enabled-state shape (pre-enablement — capture replaces this in lab/captures/)
+# structure modelled on per-target rows reported for enabled targets:
+# aggregate row first, then one row per accounted target.
+Disk quotas for usr almalinux (uid 1000):
+     Filesystem       used     quota    limit    grace    files    quota    limit    grace
+    /mnt/lustre      262144   1048576  2621440   [ 7 days ]       17      512     1024        -
+lustre-OST0000_UUID   131072    524288  1310720        -        9      256      512        -
+lustre-OST0001_UUID   131072    524288  1310720        -        8      256      512        -

@@ -1,0 +1,7 @@
+Disk usr quotas
+     Filesystem  quota_id  kbytes  bquota  blimit  bgrace   files  iquota  ilimit  igrace 
+    /mnt/lustre         0   10180       0       0       -     263       0       0       - 
+    /mnt/lustre      1000       0       0       0       -       0       0       0       - 
+    /mnt/lustre      2001   31776   65536  262144       -     503    1024    8192       - 
+    /mnt/lustre      2002   95336   65536  262144       -    2003    1024    8192       - 
+    /mnt/lustre      2003  235680   65536  262144       -    3002    1024    8192       - 

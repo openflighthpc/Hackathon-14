@@ -1,0 +1,4 @@
+# hand-built stress fixture: BOTH grace columns bracketed, exercise pop_grace
+Disk quotas for usr tester (uid 1005):
+     Filesystem      used    quota    limit        grace    files    quota    limit    grace
+ /mnt/lustre       262144    131072   524288   [ 7 days ]        3        1       10   [ 4 days ]

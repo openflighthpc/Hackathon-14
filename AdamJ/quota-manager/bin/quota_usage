@@ -1,0 +1,14 @@
+#!/usr/bin/env ruby
+# frozen_string_literal: true
+
+# No bundler on purpose: the gem is installed per-environment
+# (dev mac: ruby 3.4 + dry-cli 1.4; lab VMs: ruby 3.0 + dry-cli 1.2 via `gem
+# install dry-cli`). A mac-generated Gemfile.lock must never gate the VMs.
+begin
+  require "dry/cli"
+rescue LoadError
+  abort "dry-cli is missing — run: gem install dry-cli"
+end
+require_relative "../lib/quota_manager"
+
+Dry::CLI.new(QuotaManager::CLI::Commands).call
